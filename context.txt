@@ -1,0 +1,20 @@
+Context:
+I am building a custom table visual in Power BI. I need a highly configurable template where columns can be rearranged, formatted, and designated as hierarchical drill-downs directly via Power BI  setting.
+
+Data Requirements:
+The template should accommodate three types of columns:
+
+Hierarchy Columns: Columns that support a drill-down experience (e.g., clicking a + / - icon expands/collapses the row hierarchy).
+
+Standard Columns: Basic text or numeric columns.
+
+Data Bar Columns: Columns that display a horizontal bar chart with the data value aligned to the right.
+
+Configuration & Flexibility Requirements:
+custom visual must  allow users to configure the following:
+
+Column Ordering: The ability to dynamically change the X-axis placement/sequence of any column in the table.
+
+Hierarchy Designation: A setting to specify which column acts as the parent/child hierarchy.
+
+Data Bar & Font Formatting: A configuration mapping to specify which column(s) should render as horizontal bars, including font styling (size, color, weight) for the associated text labels.

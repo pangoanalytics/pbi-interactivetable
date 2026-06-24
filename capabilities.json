@@ -1,0 +1,128 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Hierarchy",
+            "name": "rows",
+            "kind": "Grouping",
+            "description": "Fields that define hierarchy levels for expand/collapse (top to bottom = outermost to innermost)"
+        },
+        {
+            "displayName": "Values",
+            "name": "values",
+            "kind": "Measure",
+            "description": "Measures with aggregation (Sum, Avg, Min, Max, etc.)"
+        },
+        {
+            "displayName": "Standalone Column",
+            "name": "columns",
+            "kind": "Grouping",
+            "description": "Non-aggregated text or categorical fields shown as standalone flat columns"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "table": {
+                "rows": {
+                    "select": [
+                        { "for": { "in": "rows" } },
+                        { "for": { "in": "columns" } },
+                        { "for": { "in": "values" } }
+                    ],
+                    "dataReductionAlgorithm": { "window": { "count": 30000 } }
+                }
+            }
+        }
+    ],
+    "objects": {
+        "columnSettings": {
+            "properties": {
+                "columnWidth": { "type": { "numeric": true } },
+                "visible": { "type": { "bool": true } },
+                "displayName": { "type": { "text": true } },
+                "isDataBar": { "type": { "bool": true } },
+                "barColor": { "type": { "fill": { "solid": { "color": true } } } },
+                "fontSize": { "type": { "formatting": { "fontSize": true } } },
+                "fontColor": { "type": { "fill": { "solid": { "color": true } } } },
+                "fontBold": { "type": { "bool": true } },
+                "fontItalic": { "type": { "bool": true } },
+                "fontUnderline": { "type": { "bool": true } },
+                "alignment": {
+                    "type": {
+                        "enumeration": [
+                            { "value": "auto", "displayName": "Auto" },
+                            { "value": "left", "displayName": "Left" },
+                            { "value": "center", "displayName": "Center" },
+                            { "value": "right", "displayName": "Right" }
+                        ]
+                    }
+                },
+                "aggregation": {
+                    "type": {
+                        "enumeration": [
+                            { "value": "first", "displayName": "First" },
+                            { "value": "last", "displayName": "Last" },
+                            { "value": "min", "displayName": "Min" },
+                            { "value": "max", "displayName": "Max" },
+                            { "value": "sum", "displayName": "Sum" },
+                            { "value": "avg", "displayName": "Average" },
+                            { "value": "count", "displayName": "Count" }
+                        ]
+                    }
+                },
+                "decimalPlaces": { "type": { "numeric": true } },
+                "prefix": { "type": { "text": true } },
+                "suffix": { "type": { "text": true } },
+                "displayUnits": {
+                    "type": {
+                        "enumeration": [
+                            { "value": "none", "displayName": "None" },
+                            { "value": "thousands", "displayName": "Thousands (K)" },
+                            { "value": "millions", "displayName": "Millions (M)" },
+                            { "value": "billions", "displayName": "Billions (B)" }
+                        ]
+                    }
+                },
+                "thousandsSeparator": { "type": { "bool": true } }
+            }
+        },
+        "tableSettings": {
+            "properties": {
+                "defaultExpandLevel": { "type": { "numeric": true } },
+                "bandedRows": { "type": { "bool": true } },
+                "bandColor": { "type": { "fill": { "solid": { "color": true } } } },
+                "stickyHeader": { "type": { "bool": true } },
+                "headerFontSize": { "type": { "formatting": { "fontSize": true } } },
+                "headerFontColor": { "type": { "fill": { "solid": { "color": true } } } },
+                "headerFontBold": { "type": { "bool": true } },
+                "headerBackground": { "type": { "fill": { "solid": { "color": true } } } }
+            }
+        },
+        "filterSettings": {
+            "properties": {
+                "showSearch": { "type": { "bool": true } },
+                "showColumnFilters": { "type": { "bool": true } }
+            }
+        },
+        "persistedState": {
+            "properties": {
+                "expandState": { "type": { "text": true } },
+                "columnWidths": { "type": { "text": true } },
+                "sortState": { "type": { "text": true } },
+                "condFmtRules": { "type": { "text": true } },
+                "columnOrder": { "type": { "text": true } }
+            }
+        }
+    },
+    "privileges": [],
+    "supportsLandingPage": true,
+    "supportsEmptyDataView": true,
+    "supportsKeyboardFocus": true,
+    "supportsMultiVisualSelection": true,
+    "tooltips": {
+        "supportedTypes": {
+            "default": true,
+            "canvas": true
+        },
+        "roles": ["rows", "columns", "values"]
+    }
+}

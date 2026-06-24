@@ -1,0 +1,26 @@
+{
+  "visual": {
+    "name": "interactivetable",
+    "displayName": "Interactive Hierarchy Table",
+    "guid": "interactivetable6FA5F31D191240D6B27EF01189BF4871",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "A configurable interactive table with expandable hierarchy levels, standalone flat columns, aggregated value columns, data bars, per-column number formatting, drag-to-resize columns, sort, search, and column filters.",
+    "supportUrl": "https://github.com/pangoanalytics/pbi-interactivetable/issues",
+    "gitHubUrl": "https://github.com/pangoanalytics/pbi-interactivetable"
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Pango Analytics",
+    "email": "pangoanalytics@gmail.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": null,
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": [],
+  "version": "1.0.0.0"
+}
